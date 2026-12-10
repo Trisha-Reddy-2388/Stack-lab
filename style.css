@@ -1,0 +1,1028 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/*Media Queries starts here*/
+/*Registration media Queries starts here*/
+@media (max-width: 800px) {
+    .Register {
+        grid-template-columns: minmax(110px, 28vw) minmax(180px, 46vw) !important;
+        grid-template-rows: repeat(9, auto) !important;
+        justify-content: center !important;
+        column-gap: 3vw !important;
+        row-gap: 1.2vh !important;
+    }
+
+    .Register label {
+        font-size: 15px !important;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    select,
+    input[type="date"],
+    textarea {
+        width: 100% !important;
+        box-sizing: border-box !important;
+        height: auto !important;
+        min-height: 40px !important;
+    }
+
+    .submit,
+    .reset {
+        width: auto !important;
+        min-width: 80px !important;
+        height: auto !important;
+        padding: 8px 14px !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .Register {
+        grid-template-columns: 1fr !important;
+        grid-template-rows: repeat(18, auto) !important;
+        grid-template-areas:
+            "name1"
+            "name2"
+            "email1"
+            "email2"
+            "mob1"
+            "mob2"
+            "gen1"
+            "gen2"
+            "cou1"
+            "cou2"
+            "d1"
+            "d2"
+            "sk1"
+            "sk2"
+            "ad1"
+            "ad2"
+            "sub"
+            "reset" !important;
+        width: 88vw !important;
+        margin: 0 auto !important;
+        row-gap: 1vh !important;
+    }
+
+    .Register label {
+        justify-self: start !important;
+        font-size: 14px !important;
+    }
+
+    .gen2 {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    .submit,
+    .reset {
+        justify-self: stretch !important;
+        width: 100% !important;
+        margin: 0.4vh 0 !important;
+        height: 42px !important;
+    }
+}
+/*Registration media Queries ends here*/
+/*Media Queries for courses starts here*/
+@media (max-width: 800px) {
+    .cards {
+        display: grid !important;
+        grid-template-columns: 3vw 1fr 1fr 3vw !important;
+        grid-template-rows: 5vh auto auto 5vh !important;
+        grid-template-areas:
+            ". . . ."
+            ". card-py card-da ."
+            ". card-jv card-wd ."
+            ". . . ." !important;
+        column-gap: 2vw !important;
+    }
+    .cards .card-py,
+    .cards .card-da,
+    .cards .card-jv,
+    .cards .card-wd {
+   display: grid;
+   grid-template-rows: auto 4vh 4vh auto 8vh !important;
+   padding: 3vw;
+    }
+
+    .cards img {
+        height: 28vh;
+    }
+}
+
+@media (max-width: 500px) {
+    .cards {
+        display: grid !important;
+        grid-template-columns: 4vw 1fr 4vw !important;
+        grid-template-rows: 3vh auto auto auto auto 3vh !important;
+        grid-template-areas:
+            ". . ."
+            ". card-py ."
+            ". card-da ."
+            ". card-jv ."
+            ". card-wd ."
+            ". . ." !important;
+        row-gap: 2.5vh !important;
+    }
+
+    .cards .card-py,
+    .cards .card-da,
+    .cards .card-jv,
+    .cards .card-wd {
+   display: grid;
+   grid-template-rows: auto 4vh 4vh auto 8vh !important;
+   padding: 3vw;
+    }
+
+    .cards img {
+        height: 22vh;
+    }
+}
+/*Media Queries for couses ends here*/
+/*media queries for nav bar starts here*/
+@media (max-width: 800px) {
+    .navbar {
+        grid-template-columns: 3vw auto 1fr auto 3vw !important;
+        height: auto !important;
+        column-gap: 1.5vw !important;
+        row-gap: 0.8vh !important;
+    }
+
+    .navbar .logo-container {
+        grid-column: 2 !important;
+        justify-self: start !important;
+    }
+
+    .navbar .logo-container .logo-img {
+        height: 7vh !important;
+    }
+
+    .navbar .title {
+        grid-column: 3 !important;
+    }
+
+    .navbar .title h1 {
+        font-size: 20px !important;
+    }
+
+    .navbar .title p {
+        font-size: 12px !important;
+    }
+
+    .navbar nav {
+        grid-column: 4 !important;
+        justify-self: end !important;
+    }
+
+    .nav-links {
+        gap: 12px !important;
+    }
+
+    .nav-links a {
+        font-size: 15px !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        grid-template-columns: 4vw auto 1fr 4vw !important;
+        grid-template-rows: auto auto !important;
+        height: auto !important;
+        row-gap: 1vh !important;
+    }
+
+    .navbar .logo-container {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+        justify-self: start !important;
+    }
+
+    .navbar .logo-container .logo-img {
+        height: 5.5vh !important;
+    }
+
+    .navbar .title {
+        grid-column: 3 !important;
+        grid-row: 1 !important;
+        justify-self: start !important;
+    }
+
+    .navbar .title h1 {
+        font-size: 17px !important;
+    }
+
+    .navbar .title p {
+        font-size: 10px !important;
+    }
+
+    .navbar nav {
+        grid-column: 2 / 4 !important;
+        grid-row: 2 !important;
+        justify-self: center !important;
+    }
+
+    .nav-links {
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 10px !important;
+    }
+
+    .nav-links a {
+        font-size: 13px !important;
+    }
+} 
+/* Media Queries for nav bar ends here*/
+/*Media Queries ends here*/
+/* index css starts here*/
+ul li{
+    text-decoration: none;
+}
+.navbar{
+    background-color: rgb(243, 232, 213);
+    top:0;
+    position: sticky;
+    z-index: 900;
+    box-shadow: 0px 6px 6px 0px grey;
+    display: grid;
+    grid-template-columns: 3vw 7vw 1fr 1fr auto 3vw ;
+    align-items: center;
+    height: 13vh;
+}
+.navbar .logo-container{
+    display: flex;
+    grid-column: 2;
+    justify-self: center;
+    align-items: center;
+    gap: 2px;
+    
+}
+.navbar .title a{
+    text-decoration: none;
+    color: black;
+}
+.navbar .title a h1:hover,
+.navbar .title a p:hover,
+.nav-links a:hover{
+    color: rgb(151, 83, 83);
+    text-shadow: 3px 1px 2px  rgb(194, 186, 186);
+}
+.navbar .title .up{
+    grid-row: 1;
+}
+.navbar .title .down{
+    grid-row: 2;
+}
+.navbar .title{
+    display: flex;
+    grid-column: 3;
+    justify-self: auto;
+    
+}
+.navbar .logo-container .logo-img{ 
+    height: 10vh;
+    width: auto;
+    border-radius: 7px;
+}
+.navbar nav
+{
+    grid-column: 5;
+    justify-self: end;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 1.5vw;
+}
+.nav-links a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 400;
+    color: black;
+}
+.nav-links a:hover{
+    color: rgb(151, 83, 83);
+    text-decoration: underline;
+}
+main{
+    display: grid;
+    grid-template-columns: 3vw auto 3vw;
+    grid-template-rows: auto auto;
+    background-color: rgb(255, 251, 245);  
+    position: relative;
+}
+main .hero-bg {
+    grid-row: 1;
+    grid-column: 2;
+    position: relative;
+}
+main .back-img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+main .desc1{
+    position: absolute;
+    z-index: 1;
+    left: 2vw;
+    bottom: 35%;
+    color: aliceblue;
+    max-width: 45vw;
+}
+main .desc1 button{
+    background-color: rgb(226, 143, 9);
+    margin: 10px;
+    border-style: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+main .desc1 button:hover{
+    background-color: rgb(246, 124, 63);
+}
+main .desc1 button a{
+    text-decoration: none;
+    font-size: small;
+    font-weight: 600;
+    color: white;
+}
+main .desc1 button a:hover{
+    color: black;
+    font-weight: 300;
+}
+main .highlight{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-row: 2;
+    grid-column: 2;
+    gap: 2vw;
+    width: 75vw;
+    height: auto;
+    justify-self: center;
+    position: relative;
+    top: -60px;
+    z-index: 2;
+}
+main .highlight .highlgt1{
+    border:1px solid transparent;
+    padding: 15px;
+    border-radius: 25px;
+    box-shadow: 0px 6px 6px 0px grey;
+    background-color: rgb(255, 255, 255);
+    display: grid;
+    gap: 1.5vh;
+} 
+main .highlight .highlgt1:hover{
+    background-color: rgb(253, 237, 208);
+    transform: translatey(-30px);
+}
+main .highlight .highlgt1 img{
+   height: 15vh;
+   width: auto;
+   display: block;
+   justify-self: start;
+   border-radius:50%;
+    
+}
+footer{
+    display: grid;
+    grid-template-columns: 3vw 1fr 1fr 1fr 1fr 3vw;
+    justify-content:space-evenly;
+    background-color: rgb(243, 232, 213);
+    gap: 1vw;
+    padding: 7vh 0 0 0;
+}
+footer .foot-logo{
+    grid-column: 2;
+}
+footer .foot-logo i{
+    color: rgb(23, 37, 64) ;
+    display: inline-block;
+    font-size: larger;
+    margin: 10px 0 0 10px;
+}
+footer .foot-logo img{
+    height: 20vh;
+    width: 10vw;
+}
+footer .contact ul b,
+footer .aboutus ul b,
+footer .social-media ul b{
+    display: block;
+    margin-bottom: 12px;
+    font-size: x-large;
+    color: rgb(23, 37, 64);
+}
+footer .contact ul li,
+footer .social-media ul li{
+    list-style: none;
+    font-weight: normal;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+    font-size: 18px;
+    color: rgb(23, 37, 64);
+}
+footer .contact ul li i,
+footer .social-media ul li i{
+    grid-column: 1;
+    margin-right: 6px;
+    color: rgb(23, 37, 64);
+}
+footer .contact ul li strong{
+    margin-right: 6px;
+}
+.address-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+footer .contact ul b:hover,
+footer .aboutus ul b:hover,
+footer .social-media ul b:hover{
+    color: rgb(151, 83, 83);
+    text-decoration: underline;
+}
+footer .contact ul li i:hover,
+footer .contact ul li:hover,
+footer .social-media ul li i:hover,
+footer .social-media ul li:hover,
+footer .social-media ul li a:hover
+{
+    color: rgb(151, 83, 83);
+}
+
+footer .aboutus ul li{
+    font-size: 17px;
+    color: rgb(23, 37, 64);
+    list-style: none;
+    font-weight: normal;
+}
+.social-media{
+    display: flex;
+    justify-content: center;
+}
+footer .aboutus ul li .highlight{
+    font-weight: 600;
+}
+footer .aboutus ul li .highlight:hover{
+    font-weight: 600;
+    color: rgb(151, 83, 83);
+}
+footer .social-media ul li a{
+    text-decoration: none;
+    color: black;
+}
+.scrol button{
+    position: fixed;
+    bottom: 3vh;
+    right: 1vw;
+    z-index: 1000;
+    background-color: rgb(244, 175, 63);
+    color: black;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 0px 1px 2px rgb(213, 211, 211);
+    padding: 10px;
+}
+.scrol button:hover{
+    color: black;
+    background-color: rgb(249, 212, 149);
+    box-shadow: 0px 0px 1px 2px rgb(209, 206, 206);
+}
+/* index css ends here*/
+/*Registration css Starts here*/
+div label span{
+    color: red;
+}
+form{
+    position: relative;
+    top: 10vh;
+}
+.regi{
+     background-color:rgb(199, 234, 249) ;
+}
+.Registration{
+    background-color:rgb(255, 240, 226);
+    display: block;
+    justify-self: center;
+    border-radius: 10px;
+    box-shadow: 10px 0px 15px 5px grey;
+    height: auto;
+    width: 28vw;
+    padding-bottom: 15px;
+}
+.Registration h1{
+    text-align: center;
+    padding: 1vh 0 1vh 0;
+}
+
+.Register {
+    display: grid;
+    grid-template-columns: 12vw 12vw;
+    grid-template-rows: 5vh 5vh 6vh 4vh 6vh 5vh 12vh auto 5vh;
+    grid-template-areas:
+        "name1  name2"
+        "email1 email2"
+        "mob1   mob2"
+        "gen1   gen2"
+        "cou1   cou2"
+        "d1     d2"
+        "sk1    sk2"
+        "ad1    ad2"
+        "sub    reset";
+    row-gap: 1vh;
+    padding: 1vw;
+}
+.Register label{
+    justify-self: center;
+    font-size: 17px;
+}
+input[type='text'],
+input[type='tel'],
+select,
+input[type='date'],
+textarea{
+    border-style: none;
+    height: 5vh;
+    border-radius: 10px;
+    padding: 1vh;
+}
+textarea{
+    min-height: 100px;
+}
+.name1{
+grid-area: name1;
+align-self: center;
+}
+.name2 input{
+grid-area: name2;
+}
+.email1{
+grid-area: email1; 
+align-self: center; 
+}
+.email2 input{ 
+grid-area: email2;
+}
+.mob1{
+grid-area: mob1; 
+align-self: center; 
+}
+.mob2 input{
+grid-area: mob2; 
+}
+.gen1{
+grid-area: gen1;
+}
+.gen2{
+    grid-area: gen2;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+.cou1{
+grid-area: cou1; 
+align-self: center; 
+}
+.cou2 input{
+grid-area: cou2; 
+}
+.d1{ 
+grid-area: d1; 
+align-self: center; 
+}
+.d2 input{ 
+grid-area: d2; 
+}
+.sk1{
+grid-area: sk1;
+align-self: center;
+}
+.sk2{
+grid-area: sk2; 
+display: flex;  
+flex-direction: column; 
+justify-content: center;
+}
+.ad1{
+grid-area: ad1;
+align-self: center; 
+}
+.ad2 input{
+grid-area: ad2; 
+}
+.submit{ 
+grid-area: sub; 
+border-radius: 10px;
+background-color: rgb(255,222,169);
+color: black;
+font-weight: bold;
+height: 5vh;
+width: 5vw;
+justify-self: flex-end;
+margin: 1vh;
+border: none;
+}
+.reset{
+grid-area: reset; 
+border-radius: 10px;
+background-color: rgb(255,222,169);
+color: black;
+font-weight: bold;
+height: 5vh;
+width: 5vw;
+justify-self: flex-start;
+margin: 1vh;
+border: none;
+}
+input[type='text']:hover,
+input[type='tel']:hover,
+select:hover,
+input[type='date']:hover,
+textarea:hover{
+    background-color: aliceblue;
+    box-shadow: 2px 0px 2px 2px grey;
+}
+.submit:hover, 
+.reset:hover{
+    color: ghostwhite;
+    background-color: rgb(24, 66, 138);
+    box-shadow: 2px 0px 2px 2px grey;
+}
+/*Registration css ends here*/
+/*Courses css starts here*/
+
+.highlight{
+    font-weight: 600;
+}
+.cards
+{
+    display: grid;
+    grid-template-columns: 3vw 1fr 1fr 1fr 1fr 3vw;
+    grid-template-rows: 5vh auto auto 5vh;
+    grid-template-areas:
+        ". . . . . ."
+        ". card-py card-da card-jv card-wd ."
+        ". . . . . .";
+    column-gap: 2vw;
+    row-gap: 3vh;
+}
+.cards .card-py,
+.cards .card-da,
+.cards .card-jv,
+.cards .card-wd{
+   display: grid;
+   grid-template-rows: auto 4vh 4vh 41vh 8vh;
+    gap: 2vh;
+    align-content: start;
+    height: auto;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 1vw;
+    background-color: rgb(243, 232, 213);
+    line-height: 24px;
+    font-size: 17px; 
+}
+.cards .card-py{
+    grid-area: card-py;
+}
+.cards .card-da{
+    grid-area: card-da;
+}
+.cards .card-jv{
+    grid-area: card-jv;
+}
+.cards .card-wd{
+    grid-area: card-wd;
+}
+.cards img{
+    height: 30vh;
+    width: 100%;
+    align-items: center;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.cards button{
+    width:50%;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: none;
+    font-weight: bold;
+    background-color: rgb(249, 212, 149);
+    justify-self: center;
+}
+.cards button a{
+    text-decoration: none;
+    color: black;
+}
+.cards .card-py:hover,
+.cards .card-da:hover,
+.cards .card-jv:hover,
+.cards .card-wd:hover{
+    transform: translatey(-20px);
+    background-color: aliceblue;
+}
+.cards button:hover{
+    transform:scale(1.25);
+}
+.cards button a:hover{
+    text-decoration: solid;
+    color:rgb(24, 66, 138);
+}
+/*Courses css ends here*/
+/*About css starts here*/
+.iv{
+    display: grid;
+    grid-template-columns: 3vw 1fr 1fr 3vw;
+    grid-template-rows: 2vh 1fr 1fr 2vh;
+    grid-template-areas: 
+    '. . . .'
+    '. intro vision .'
+    '. intro mision .'
+    '. . . .';
+    row-gap: 3vh;
+    column-gap: 1vw;
+    height: auto;
+    width: 100%;
+}
+.intro{
+    grid-area: intro;
+    align-items: center;
+    font-size: 19px !important;
+}
+.intro,
+.vision,.mision{
+    display: grid;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgb(243, 232, 213);
+    font-size: 17px;
+    line-height: 24px;
+}
+.vision{   
+    grid-area: vision;
+}
+.mision{
+    grid-area: mision;
+}
+.intro:hover,
+.vision:hover,
+.mision:hover{
+    background-color: aliceblue;
+}
+.trainee {
+    display: grid;
+    grid-template-columns: 3vw 1fr 1fr 1fr 3vw;
+    grid-template-areas:
+        ". . . . ."
+        ". heading heading heading ."        
+        ". trainee-1 trainee-2 trainee-3 ."
+        ". . . . .";
+    column-gap: 2vw;
+    row-gap: 3vh;
+}
+.trainee .faculty{
+    display: grid;
+    grid-area: heading;
+    font-size: 24px;
+    text-align: center;
+}
+
+.trainee .trainee-1,
+.trainee .trainee-2,
+.trainee .trainee-3 {
+    display: grid;
+    align-content: start;
+    gap: 1.2vh;
+    width: 100%;
+    height: auto;
+    padding: 1.5vw;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(243, 232, 213);
+    box-sizing: border-box;
+}
+
+.trainee .trainee-1 {
+    grid-area: trainee-1;
+}
+
+.trainee .trainee-2 {
+    grid-area: trainee-2;
+}
+.trainee .trainee-3 {
+    grid-area: trainee-3;
+}
+
+.trainee img {
+    width: 100%;
+    height: 28vh;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+}
+
+.trainee h2 {
+    font-size: 22px;
+    color: black;
+}
+
+.trainee h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.trainee p {
+    font-size: 16px;
+    line-height: 24px;
+    color: black;
+}
+.trainee .trainee-1:hover,
+.trainee .trainee-2:hover,
+.trainee .trainee-3:hover {
+    transform: translateY(-20px);
+    background-color: aliceblue;
+}
+.achievements {
+    display: grid;
+    grid-template-columns: 3vw 1fr 3vw;
+    grid-template-rows: 2vh auto auto 2vh;
+    grid-template-areas:
+        ". . ."
+        ". kw ."
+        ". list ."
+        ". . .";
+    row-gap: 1vh;
+}
+
+.achievements .kw {
+    grid-area: kw;
+    font-size: 24px;
+    color: black;
+}
+
+.achievements ul {
+    grid-area: list;
+    display: grid;
+    grid-template-areas:
+        "kw1"
+        "kw2"
+        "kw3"
+        "kw4";
+    row-gap: 1vh;
+    padding: 1vw 2vw;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(243, 232, 213);
+}
+
+.achievements .kw1 { grid-area: kw1; }
+.achievements .kw2 { grid-area: kw2; }
+.achievements .kw3 { grid-area: kw3; }
+.achievements .kw4 { grid-area: kw4; }
+
+.achievements .kw1,
+.achievements .kw2,
+.achievements .kw3,
+.achievements .kw4 {
+    font-size: 18px;
+    line-height: 24px;
+}
+
+.achievements .highlight {
+    font-weight: 600;
+}
+
+/*About css ends here*/
+/*contact css starts here*/
+.con {
+    display: grid;
+    grid-template-columns: 3vw 1fr 1fr 3vw;
+    grid-template-rows: 2vh auto auto 2vh;
+    grid-template-areas:
+        ". . . ."
+        ". contact address ."
+        ". map map ."
+        ". . . .";
+    column-gap: 2vw;
+    row-gap: 2vh;
+}
+
+.contact-details {
+    display: grid;
+    grid-area: contact;
+    background-color: rgb(24, 66, 138);
+    color: white;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    padding: 1vw;
+    line-height: 24px;
+}
+
+.contact-details h2 {
+    font-size: 22px;
+    color: rgb(249, 212, 149);
+}
+
+.contact-details ul {
+    display: grid;
+    gap: 1vh;
+    list-style: none;
+}
+
+.contact-details li {
+    list-style: none;
+    font-size: 18px;
+}
+.contact-details li strong{
+    margin-right: 5px;
+}
+
+.contact-details i {
+    color: rgb(249, 212, 149);
+    margin-right: 6px;
+}
+
+.contact-form {
+    grid-area: address;
+    display: grid;
+    gap: 1.4vh;
+    align-content: start;
+    width: 100%;
+    height: auto;
+    padding: 1.5vw;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(243, 232, 213);
+}
+
+.contact-form h2 {
+    font-size: 22px;
+    color: rgb(24, 66, 138);
+}
+
+.contact-form label {
+    display: grid;
+    width: 100%;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    min-height: 110px;
+}
+
+.contact-form input[type="text"]:hover,
+.contact-form input[type="email"]:hover,
+.contact-form textarea:hover {
+    background-color: aliceblue;
+    box-shadow: 2px 0px 2px 2px grey;
+}
+
+.contact-form button {
+    width:25% ;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(226, 143, 9);
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.contact-form button:hover {
+    background-color: rgb(24, 66, 138);
+    color: ghostwhite;
+}
+
+.map-box {
+    grid-area: map;
+    width: 100%;
+    height: 35vh;
+    border-radius: 10px;
+    border: 2px solid black;
+    overflow: hidden;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+/*contact css ends here*/
