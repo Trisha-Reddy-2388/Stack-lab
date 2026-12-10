@@ -132,7 +132,7 @@
     .cards .card-jv,
     .cards .card-wd {
    display: grid;
-   grid-template-rows: auto 4vh 4vh auto 8vh !important;
+   grid-template-rows: auto 4vh 4vh 32vh 8vh !important;
    padding: 3vw;
     }
 
@@ -234,6 +234,247 @@
     }
 } 
 /* Media Queries for nav bar ends here*/
+/* Media Queries for index page starts here*/
+@media (max-width: 800px) {
+    main {
+        grid-template-columns: 3vw 1fr 3vw !important;
+        grid-template-rows: auto auto !important;
+    }
+
+    main .hero-bg {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+    }
+
+    main .back-img {
+        height: 100vh !important;
+    }
+
+    main .desc1 {
+        left: 3vw !important;
+        bottom: 57% !important;
+        max-width: 80vw !important;
+    }
+
+    main .desc1 h1 {
+        font-size: 28px !important;
+        line-height: 1.2 !important;
+    }
+
+    main .desc1 h2 {
+        font-size: 18px !important;
+    }
+
+    main .desc1 p {
+        font-size: 14px !important;
+        line-height: 20px !important;
+    }
+
+    main .highlight {
+        grid-template-columns: repeat(4, 1fr) !important;
+        grid-column: 2 !important;
+        grid-row: 2 !important;
+        width: 90vw !important;
+        top: -25px !important;
+        gap: 2vw !important;
+    }
+
+    main .highlight .highlgt1:nth-child(1) {
+        grid-column: 1 / 3 !important;
+    }
+
+    main .highlight .highlgt1:nth-child(2) {
+        grid-column: 3 / 5 !important;
+    }
+
+    main .highlight .highlgt1:nth-child(3) {
+        grid-column: 2 / 4 !important;
+    }
+
+    main .highlight .highlgt1:hover {
+        transform: translateY(-10px) !important;
+    }
+
+    footer {
+        grid-template-columns: 3vw 1fr 1fr 3vw !important;
+        grid-template-rows: auto auto auto !important;
+        grid-template-areas:
+            ". logo about ."
+            ". contact social ."
+            ". . . ." !important;
+        padding: 4vh 0 3vh 0 !important;
+        gap: 2.5vh 2vw !important;
+    }
+
+    footer .foot-logo {
+        grid-area: logo !important;
+        grid-column: auto !important;
+    }
+
+    footer .foot-logo img {
+        width: 18vw !important;
+        height: auto !important;
+    }
+
+    footer .contact {
+        grid-area: contact !important;
+    }
+
+    footer .aboutus {
+        grid-area: about !important;
+    }
+
+    footer .social-media {
+        grid-area: social !important;
+        justify-content: flex-start !important;
+    }
+
+    footer .contact ul li,
+    footer .social-media ul li,
+    footer .aboutus ul li {
+        font-size: 15px !important;
+    }
+
+    .scrol button {
+        bottom: 2vh !important;
+        right: 2vw !important;
+        padding: 8px 12px !important;
+        font-size: 13px !important;
+    }
+}
+
+/* Mobile: 500px */
+@media (max-width: 500px) {
+    main {
+        grid-template-columns: 4vw 1fr 4vw !important;
+        grid-template-rows: auto auto !important;
+    }
+
+    main .hero-bg {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+    }
+
+    main .back-img {
+        height: 100vh !important;
+    }
+
+    main .desc1 {
+        left: 3vw !important;
+        right: 3vw !important;
+        bottom: 60% !important;
+        max-width: 90vw !important;
+    }
+
+    main .desc1 h1 {
+        font-size: 22px !important;
+        line-height: 1.2 !important;
+    }
+
+    main .desc1 h2 {
+        font-size: 15px !important;
+    }
+
+    main .desc1 p {
+        font-size: 13px !important;
+        line-height: 18px !important;
+    }
+
+    main .desc1 p br {
+        display: none !important;
+    }
+
+    main .highlight {
+        grid-template-columns: 1fr !important;
+        grid-column: 2 !important;
+        grid-row: 2 !important;
+        width: 100% !important;
+        top: 0 !important;
+        margin-top: 2vh !important;
+        gap: 2vh !important;
+    }
+
+    main .highlight .highlgt1:nth-child(1),
+    main .highlight .highlgt1:nth-child(2),
+    main .highlight .highlgt1:nth-child(3) {
+        grid-column: 1 !important;
+    }
+
+    main .highlight .highlgt1 {
+        padding: 14px !important;
+        border-radius: 16px !important;
+    }
+
+    main .highlight .highlgt1 img {
+        height: 10vh !important;
+    }
+
+    main .highlight .highlgt1:hover {
+        transform: translateY(-6px) !important;
+    }
+
+    footer {
+        grid-template-columns: 4vw 1fr 4vw !important;
+        grid-template-rows: auto auto auto auto auto !important;
+        grid-template-areas:
+            ". logo ."
+            ". about ."
+            ". contact ."
+            ". social ."
+            ". . ." !important;
+        padding: 4vh 0 5vh 0 !important;
+        gap: 2.5vh !important;
+    }
+
+    footer .foot-logo {
+        grid-area: logo !important;
+        grid-column: auto !important;
+    }
+
+    footer .foot-logo img {
+        width: 32vw !important;
+        height: auto !important;
+    }
+
+    footer .foot-logo i {
+        font-size: 15px !important;
+        margin-left: 0 !important;
+    }
+
+    footer .contact {
+        grid-area: contact !important;
+    }
+
+    footer .aboutus {
+        grid-area: about !important;
+    }
+
+    footer .social-media {
+        grid-area: social !important;
+        justify-content: flex-start !important;
+    }
+
+    footer .contact ul b,
+    footer .aboutus ul b,
+    footer .social-media ul b {
+        font-size: 18px !important;
+    }
+
+    footer .contact ul li,
+    footer .social-media ul li,
+    footer .aboutus ul li {
+        font-size: 14px !important;
+        line-height: 20px !important;
+    }
+
+    .scrol button {
+        bottom: 2vh !important;
+        right: 3vw !important;
+        padding: 7px 10px !important;
+        font-size: 12px !important;
+    }
+}
+/* Media Queries for index page ends here*/
 /*Media Queries ends here*/
 /* index css starts here*/
 ul li{
@@ -510,7 +751,7 @@ form{
     border-radius: 10px;
     box-shadow: 10px 0px 15px 5px grey;
     height: auto;
-    width: 28vw;
+    width: auto;
     padding-bottom: 15px;
 }
 .Registration h1{
@@ -670,6 +911,7 @@ textarea:hover{
     column-gap: 2vw;
     row-gap: 3vh;
 }
+
 .cards .card-py,
 .cards .card-da,
 .cards .card-jv,
@@ -706,32 +948,34 @@ textarea:hover{
     object-fit: cover;
     border-radius: 10px;
 }
-.cards button{
-    width:50%;
-    padding: 10px;
+
+.cards a {
+    display: inline-flex;
+    width: fit-content;
+    justify-self: start;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 10px;
+    background-color: rgb(226, 143, 9);
     border-radius: 10px;
-    border-style: none;
-    font-weight: bold;
-    background-color: rgb(249, 212, 149);
-    justify-self: center;
-}
-.cards button a{
+    border: none;
     text-decoration: none;
-    color: black;
+    box-sizing: border-box;
 }
+
 .cards .card-py:hover,
 .cards .card-da:hover,
 .cards .card-jv:hover,
-.cards .card-wd:hover{
-    transform: translatey(-20px);
+.cards .card-wd:hover {
+    transform: translateY(-20px);
     background-color: aliceblue;
 }
-.cards button:hover{
-    transform:scale(1.25);
-}
-.cards button a:hover{
-    text-decoration: solid;
-    color:rgb(24, 66, 138);
+
+.cards a:hover {
+    background-color: rgb(24, 66, 138);
+    color: ghostwhite;
+     transform: scale(1.00);
+    border: none;
 }
 /*Courses css ends here*/
 /*About css starts here*/
@@ -995,8 +1239,8 @@ textarea:hover{
     box-shadow: 2px 0px 2px 2px grey;
 }
 
-.contact-form button {
-    width:25% ;
+.contact-form button{
+    width:100% ;
     padding: 10px 18px;
     border: none;
     border-radius: 10px;
