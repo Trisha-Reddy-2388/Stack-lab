@@ -475,6 +475,200 @@
     }
 }
 /* Media Queries for index page ends here*/
+/* Media Queries for about page starts here*/
+@media (max-width: 800px) {
+    .iv {
+        grid-template-columns: 3vw 1fr 3vw !important;
+        grid-template-rows: auto auto auto auto !important;
+        grid-template-areas:
+            ". intro ."
+            ". vision ."
+            ". mision ."
+            ". . ." !important;
+        row-gap: 2vh !important;
+        column-gap: 0 !important;
+    }
+
+    .intro,
+    .vision,
+    .mision {
+        font-size: 16px !important;
+        line-height: 22px !important;
+        padding: 14px !important;
+    }
+
+    .intro h1,
+    .vision h2,
+    .mision h2 {
+        font-size: 22px !important;
+    }
+
+    .trainee {
+        grid-template-columns: 3vw 1fr 1fr 3vw !important;
+        grid-template-areas:
+            ". heading heading ."
+            ". trainee-1 trainee-2 ."
+            ". trainee-3 . ." !important;
+        column-gap: 2vw !important;
+        row-gap: 2.5vh !important;
+    }
+
+    .trainee .faculty {
+        font-size: 21px !important;
+    }
+
+    .trainee .trainee-1,
+    .trainee .trainee-2,
+    .trainee .trainee-3 {
+        padding: 14px !important;
+    }
+
+    .trainee img {
+        height: 200px !important;
+    }
+
+    .trainee h2 {
+        font-size: 19px !important;
+    }
+
+    .trainee h3 {
+        font-size: 15px !important;
+    }
+
+    .trainee p {
+        font-size: 14px !important;
+        line-height: 21px !important;
+    }
+
+    .trainee .trainee-1:hover,
+    .trainee .trainee-2:hover,
+    .trainee .trainee-3:hover {
+        transform: translateY(-10px) !important;
+    }
+
+    .achievements {
+        grid-template-columns: 3vw 1fr 3vw !important;
+        grid-template-rows: auto auto !important;
+        grid-template-areas:
+            ". kw ."
+            ". list ." !important;
+    }
+
+    .achievements .kw {
+        font-size: 21px !important;
+    }
+
+    .achievements ul {
+        padding: 14px 18px !important;
+    }
+
+    .achievements .kw1,
+    .achievements .kw2,
+    .achievements .kw3,
+    .achievements .kw4 {
+        font-size: 16px !important;
+        line-height: 22px !important;
+    }
+}
+
+/* Mobile: 500px */
+@media (max-width: 500px) {
+    .iv {
+        grid-template-columns: 4vw 1fr 4vw !important;
+        grid-template-rows: auto auto auto auto !important;
+        grid-template-areas:
+            ". intro ."
+            ". vision ."
+            ". mision ."
+            ". . ." !important;
+        row-gap: 18px !important;
+        column-gap: 0 !important;
+    }
+
+    .intro,
+    .vision,
+    .mision {
+        font-size: 14px !important;
+        line-height: 20px !important;
+        padding: 12px !important;
+    }
+
+    .intro h1,
+    .vision h2,
+    .mision h2 {
+        font-size: 19px !important;
+    }
+
+    .trainee {
+        grid-template-columns: 4vw 1fr 4vw !important;
+        grid-template-areas:
+            ". heading ."
+            ". trainee-1 ."
+            ". trainee-2 ."
+            ". trainee-3 ." !important;
+        column-gap: 0 !important;
+        row-gap: 18px !important;
+    }
+
+    .trainee .faculty {
+        font-size: 19px !important;
+    }
+
+    .trainee .trainee-1,
+    .trainee .trainee-2,
+    .trainee .trainee-3 {
+        padding: 12px !important;
+    }
+
+    .trainee img {
+        height: 200px !important;
+    }
+
+    .trainee h2 {
+        font-size: 18px !important;
+    }
+
+    .trainee h3 {
+        font-size: 14px !important;
+    }
+
+    .trainee p {
+        font-size: 13px !important;
+        line-height: 19px !important;
+    }
+
+    .trainee .trainee-1:hover,
+    .trainee .trainee-2:hover,
+    .trainee .trainee-3:hover {
+        transform: translateY(-6px) !important;
+    }
+
+    .achievements {
+        grid-template-columns: 4vw 1fr 4vw !important;
+        grid-template-rows: auto auto !important;
+        grid-template-areas:
+            ". kw ."
+            ". list ." !important;
+    }
+
+    .achievements .kw {
+        font-size: 19px !important;
+    }
+
+    .achievements ul {
+        padding: 12px 14px !important;
+        row-gap: 10px !important;
+    }
+
+    .achievements .kw1,
+    .achievements .kw2,
+    .achievements .kw3,
+    .achievements .kw4 {
+        font-size: 14px !important;
+        line-height: 20px !important;
+    }
+}
+/* Media Queries for about page ends here*/
 /*Media Queries ends here*/
 /* index css starts here*/
 ul li{
@@ -1136,10 +1330,6 @@ textarea:hover{
 .achievements .kw4 {
     font-size: 18px;
     line-height: 24px;
-}
-
-.achievements .highlight {
-    font-weight: 600;
 }
 
 /*About css ends here*/
